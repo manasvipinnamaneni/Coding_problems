@@ -419,6 +419,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1070-product-sales-analysis-iii](https://github.com/manasvipinnamaneni/Coding_problems/tree/master/1070-product-sales-analysis-iii) |
 | [1141-user-activity-for-the-past-30-days-i](https://github.com/manasvipinnamaneni/Coding_problems/tree/master/1141-user-activity-for-the-past-30-days-i) |
 | [1148-article-views-i](https://github.com/manasvipinnamaneni/Coding_problems/tree/master/1148-article-views-i) |
+| [1667-fix-names-in-a-table](https://github.com/manasvipinnamaneni/Coding_problems/tree/master/1667-fix-names-in-a-table) |
 | [1683-invalid-tweets](https://github.com/manasvipinnamaneni/Coding_problems/tree/master/1683-invalid-tweets) |
 | [1729-find-followers-count](https://github.com/manasvipinnamaneni/Coding_problems/tree/master/1729-find-followers-count) |
 | [1757-recyclable-and-low-fat-products](https://github.com/manasvipinnamaneni/Coding_problems/tree/master/1757-recyclable-and-low-fat-products) |
