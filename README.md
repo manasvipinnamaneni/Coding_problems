@@ -179,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2029-stone-game-ix](https://github.com/manasvipinnamaneni/Coding_problems/tree/master/2029-stone-game-ix) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/manasvipinnamaneni/Coding_problems/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 | [3731-find-missing-elements](https://github.com/manasvipinnamaneni/Coding_problems/tree/master/3731-find-missing-elements) |
+| [3898-find-the-degree-of-each-vertex](https://github.com/manasvipinnamaneni/Coding_problems/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Hash Table
 |  |
 | ------- |
@@ -386,6 +387,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0463-island-perimeter](https://github.com/manasvipinnamaneni/Coding_problems/tree/master/0463-island-perimeter) |
 | [0766-toeplitz-matrix](https://github.com/manasvipinnamaneni/Coding_problems/tree/master/0766-toeplitz-matrix) |
 | [0867-transpose-matrix](https://github.com/manasvipinnamaneni/Coding_problems/tree/master/0867-transpose-matrix) |
+| [3898-find-the-degree-of-each-vertex](https://github.com/manasvipinnamaneni/Coding_problems/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Simulation
 |  |
 | ------- |
@@ -500,4 +502,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/manasvipinnamaneni/Coding_problems/tree/master/0022-generate-parentheses) |
+## Graph Theory
+|  |
+| ------- |
+| [3898-find-the-degree-of-each-vertex](https://github.com/manasvipinnamaneni/Coding_problems/tree/master/3898-find-the-degree-of-each-vertex) |
 <!---LeetCode Topics End-->
