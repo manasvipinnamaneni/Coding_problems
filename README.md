@@ -178,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1679-max-number-of-k-sum-pairs](https://github.com/manasvipinnamaneni/Coding_problems/tree/master/1679-max-number-of-k-sum-pairs) |
 | [2029-stone-game-ix](https://github.com/manasvipinnamaneni/Coding_problems/tree/master/2029-stone-game-ix) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/manasvipinnamaneni/Coding_problems/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
+| [3668-restore-finishing-order](https://github.com/manasvipinnamaneni/Coding_problems/tree/master/3668-restore-finishing-order) |
 | [3731-find-missing-elements](https://github.com/manasvipinnamaneni/Coding_problems/tree/master/3731-find-missing-elements) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/manasvipinnamaneni/Coding_problems/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Hash Table
@@ -215,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1189-maximum-number-of-balloons](https://github.com/manasvipinnamaneni/Coding_problems/tree/master/1189-maximum-number-of-balloons) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/manasvipinnamaneni/Coding_problems/tree/master/1679-max-number-of-k-sum-pairs) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/manasvipinnamaneni/Coding_problems/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
+| [3668-restore-finishing-order](https://github.com/manasvipinnamaneni/Coding_problems/tree/master/3668-restore-finishing-order) |
 | [3731-find-missing-elements](https://github.com/manasvipinnamaneni/Coding_problems/tree/master/3731-find-missing-elements) |
 ## Sorting
 |  |
