@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0098-validate-binary-search-tree](https://github.com/manasvipinnamaneni/Coding_problems/tree/master/0098-validate-binary-search-tree) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/manasvipinnamaneni/Coding_problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/manasvipinnamaneni/Coding_problems/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/manasvipinnamaneni/Coding_problems/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/manasvipinnamaneni/Coding_problems/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/manasvipinnamaneni/Coding_problems/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/manasvipinnamaneni/Coding_problems/tree/master/0530-minimum-absolute-difference-in-bst) |
@@ -512,4 +513,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3898-find-the-degree-of-each-vertex](https://github.com/manasvipinnamaneni/Coding_problems/tree/master/3898-find-the-degree-of-each-vertex) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/manasvipinnamaneni/Coding_problems/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
